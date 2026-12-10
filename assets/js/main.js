@@ -3,7 +3,8 @@
 const CONFIG = {
   email: '',
   githubUser: 'andersonrocha2040-ai',
-  linkedinUrl: '',
+  linkedinUrl: 'https://www.linkedin.com/in/anderson-mateus-48337a450',
+  credlyUrl: 'https://www.credly.com/users/anderson-mateus.ac5faa60',
   repos: {
     'rh-management': '',
     'loja-horizonte': '',
@@ -46,6 +47,9 @@ const CONFIG = {
   }
   if (safe(CONFIG.linkedinUrl)) {
     const a = $('#lnk-linkedin'); a.href = CONFIG.linkedinUrl; a.hidden = false; any = true;
+  }
+  if (safe(CONFIG.credlyUrl)) {
+    const a = $('#lnk-credly'); a.href = CONFIG.credlyUrl; a.hidden = false; any = true;
   }
   if (any) $('#contact-note').hidden = true;
 
