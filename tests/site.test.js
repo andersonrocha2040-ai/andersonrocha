@@ -8,7 +8,8 @@ const js = readFileSync(new URL('../assets/js/main.js', import.meta.url), 'utf8'
 test('os recursos locais referenciados no HTML existem', () => {
   const references = [...html.matchAll(/(?:src|href)="([^"]+)"/g)]
     .map((match) => match[1])
-    .filter((path) => !/^(https?:|mailto:|#)/i.test(path));
+    .filter((path) => !/^(https?:|mailto:|#)/i.test(path))
+    .map((path) => path.split(/[?#]/)[0]);
   for (const reference of references) {
     assert.equal(existsSync(new URL('../' + reference, import.meta.url)), true, `Recurso em falta: ${reference}`);
   }
