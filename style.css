@@ -22,3 +22,32 @@
 @media(prefers-reduced-motion:reduce){
   *,*::before,*::after{scroll-behavior:auto!important;transition:none!important;animation:none!important}
 }
+
+
+/* Formação e apresentação visual do projeto */
+.education{display:grid;grid-template-columns:.9fr 1.1fr;gap:7vw;border-top:1px solid var(--line)}
+.education-content{padding-top:2.5rem;max-width:620px}
+.education-card{background:var(--white);border:1px solid var(--line);padding:2rem}
+.education-label{font-size:.65rem;letter-spacing:.14em;font-weight:700;color:#8b7654}
+.education-card h3{font:650 clamp(1.35rem,2.4vw,2rem)/1.2 var(--display);letter-spacing:-.04em;margin:1rem 0 .4rem}
+.education-acronym{font:italic 1rem var(--serif);color:#9b835d;margin:.2rem 0 1rem}
+.education-card>p:last-child,.education-note{font-size:.86rem;color:var(--muted)}
+.education-note{margin-top:1rem}
+.project-visual{margin:1.3rem 0 .6rem;max-width:500px}
+.visual-window{overflow:hidden;border:1px solid #d8d3c8;border-radius:8px;background:#f3f0e8;box-shadow:0 12px 26px rgba(25,26,24,.08)}
+.visual-window-bar{height:31px;background:#e8e4da;display:flex;align-items:center;gap:5px;padding:0 10px}
+.visual-window-bar i{width:6px;height:6px;border-radius:50%;background:#b4ad9e}
+.visual-window-bar span{font-size:8px;letter-spacing:.08em;color:#77766f;margin-left:8px}
+.visual-layout{display:grid;grid-template-columns:24% 1fr;min-height:130px}
+.visual-sidebar{background:#242620;padding:15px 10px;display:flex;flex-direction:column;gap:10px}
+.visual-sidebar b{height:9px;width:65%;background:#bda77f;border-radius:3px;margin-bottom:5px}
+.visual-sidebar i{height:5px;width:85%;background:#686960;border-radius:3px}
+.visual-main{padding:14px}
+.visual-main>b{display:block;width:45%;height:9px;background:#383a34;border-radius:3px;margin-bottom:14px}
+.visual-stats{display:grid;grid-template-columns:repeat(3,1fr);gap:7px}
+.visual-stats i{height:28px;border:1px solid #d8d3c8;background:#fbfaf6;border-radius:3px}
+.visual-table{margin-top:9px;display:flex;flex-direction:column;gap:5px}
+.visual-table i{height:5px;background:#d9d3c7;border-radius:3px}
+.visual-caption{font-size:.65rem!important;color:var(--muted)!important;margin:.5rem 0 0!important}
+.contact-note{font-size:.78rem!important;color:var(--muted);margin-top:1.2rem}
+@media(max-width:800px){.education{grid-template-columns:1fr;gap:1.5rem}.education-content{padding-top:0}}
