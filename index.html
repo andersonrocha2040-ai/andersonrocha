@@ -3,18 +3,23 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f3f0e8">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Anderson Rocha | Portefólio IT">
+  <meta property="og:description" content="Desenvolvimento web, redes, infraestrutura e administração de sistemas.">
   <meta name="description" content="Portefólio profissional de Anderson Rocha — IT, desenvolvimento web, redes e sistemas.">
   <title>Anderson Rocha | Portefólio IT</title>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="assets/css/style.css">
+  <link rel="stylesheet" href="style.css">
 </head>
 <body>
+  <a class="skip-link" href="#conteudo">Saltar para o conteúdo</a>
   <header class="site-header">
     <a class="brand" href="#inicio" aria-label="Anderson Rocha — início">AR<span>.</span></a>
-    <button class="menu-toggle" aria-label="Abrir menu" aria-expanded="false">☰</button>
-    <nav class="nav" aria-label="Navegação principal">
+    <button class="menu-toggle" aria-label="Abrir menu" aria-expanded="false" aria-controls="primary-navigation">☰</button>
+    <nav class="nav" id="primary-navigation" aria-label="Navegação principal">
       <a href="#sobre">Sobre</a>
       <a href="#competencias">Competências</a>
       <a href="#projetos">Projetos</a>
@@ -23,7 +28,7 @@
     </nav>
   </header>
 
-  <main>
+  <main id="conteudo">
     <section class="hero section" id="inicio">
       <div class="hero-copy">
         <p class="eyebrow" data-pt="PORTefÓLIO · TECNOLOGIAS DE INFORMAÇÃO" data-en="PORTFOLIO · INFORMATION TECHNOLOGY">PORTEFÓLIO · TECNOLOGIAS DE INFORMAÇÃO</p>
@@ -115,6 +120,6 @@
     <p>© <span id="year"></span> Anderson Rocha. <span data-pt="Desenvolvido com dedicação." data-en="Built with care.">Desenvolvido com dedicação.</span></p>
     <a href="#inicio" data-pt="Voltar ao topo ↑" data-en="Back to top ↑">Voltar ao topo ↑</a>
   </footer>
-  <script src="assets/js/script.js"></script>
+  <script src="script.js"></script>
 </body>
 </html>
