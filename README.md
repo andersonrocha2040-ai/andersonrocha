@@ -1,23 +1,57 @@
-# Anderson Rocha — Portefólio
+# Portefólio — Anderson Mateus
 
-Portefólio pessoal desenvolvido com HTML, CSS e JavaScript, com design responsivo e alternância entre português e inglês.
+Website pessoal para apresentar o percurso, competências, projetos e contactos de **Anderson Mateus**, Técnico de Programação de Sistemas de Informação.
+
+🌐 **Website:** https://andersonrocha2040-ai.github.io/andersonrocha/
+
+## Sobre o projeto
+
+O portefólio foi desenvolvido com tecnologias web fundamentais e tem como objetivo apresentar projetos e conhecimentos de forma simples, acessível e organizada.
+
+## Tecnologias
+
+- HTML5
+- CSS3
+- JavaScript
+
+## Funcionalidades e apresentação
+
+- Secções de apresentação, competências, projetos e contactos.
+- Layout adaptável a diferentes tamanhos de ecrã.
+- Conteúdo em português e inglês.
+- Ligações para projetos, LinkedIn e credenciais.
+
+## Executar localmente
+
+1. Clonar o repositório:
+
+   ```bash
+   git clone https://github.com/andersonrocha2040-ai/andersonrocha.git
+   cd andersonrocha
+   ```
+
+2. Abrir o ficheiro `index.html` num navegador.
+
+Não é necessário instalar dependências para a execução estática básica, salvo se forem adicionadas ferramentas de desenvolvimento no futuro.
 
 ## Publicação com GitHub Pages
 
-1. Coloca os ficheiros na raiz do repositório `andersonrocha`.
-2. Abre **Settings → Pages** no GitHub.
-3. Em **Build and deployment**, escolhe **Deploy from a branch**.
-4. Seleciona a branch `main` e a pasta `/ (root)`.
-5. Guarda. O GitHub apresentará o endereço publicado.
+O website é publicado através do GitHub Pages. Para rever ou configurar a publicação:
 
-## Personalização antes de publicar
+1. Abrir **Settings → Pages** no repositório.
+2. Em **Build and deployment**, selecionar **Deploy from a branch**.
+3. Escolher a branch `main` e a pasta `/(root)`, se essa continuar a ser a configuração do projeto.
+4. Guardar e aguardar a publicação.
 
-- Confirma o nome e a descrição.
-- Adiciona LinkedIn e email profissional em `index.html` apenas se quiseres torná-los públicos.
-- Revê as competências para refletirem a tua experiência real.
-- Adiciona outros projetos quando estiverem documentados.
-- Confirma que as ligações dos repositórios estão corretas.
+## Melhorias futuras
 
-## Projeto em destaque
+- Adicionar imagens reais dos projetos.
+- Melhorar a descrição técnica e o contexto de cada projeto.
+- Rever acessibilidade, desempenho e apresentação em dispositivos móveis.
+- Manter as ligações e informações profissionais atualizadas.
 
-O SODECIA ACCESS 2.0 é apresentado como projeto em desenvolvimento e validação técnica. A publicação do código-fonte não equivale a validação funcional ou de segurança.
+## Contactos
+
+- **LinkedIn:** [Anderson Mateus](https://www.linkedin.com/in/anderson-mateus-48337a450)
+- **Credly:** [Credenciais](https://www.credly.com/users/anderson-mateus.ac5faa60)
+- **Email:** [andersonrocha2040@gmail.com](mailto:andersonrocha2040@gmail.com)
