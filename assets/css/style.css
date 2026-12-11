@@ -28,6 +28,7 @@ nav .cta-link:hover{background:#a2e3d1;color:var(--dark)}
 .eyebrow{margin:0 0 22px;color:#a8b8b5;font-size:.74rem;font-weight:700;letter-spacing:.16em;line-height:1.6;text-transform:uppercase}
 h1{max-width:16ch;margin:0 0 24px;color:#f7faf8;font-size:clamp(2.8rem,5.5vw,5.15rem);font-weight:650;letter-spacing:-.065em;line-height:1.02}
 .accent{color:var(--accent)}
+.hero h1 .accent{color:#f7faf8}
 .lead{max-width:62ch;margin:0;color:#bdc9c6;font-size:1.08rem;line-height:1.85}
 .hero-meta{display:flex;align-items:center;gap:10px;margin-top:27px;color:#d5e0dc;font-size:.82rem}
 .status-dot{width:8px;height:8px;border-radius:50%;background:var(--accent);box-shadow:0 0 0 5px rgba(120,199,177,.13)}
