@@ -1,7 +1,7 @@
 'use strict';
 /* Configuração dos contactos e repositórios públicos. */
 const CONFIG = {
-  email: '',
+  email: 'andersonrocha2040@gmail.com',
   githubUser: 'andersonrocha2040-ai',
   linkedinUrl: 'https://www.linkedin.com/in/anderson-mateus-48337a450',
   credlyUrl: 'https://www.credly.com/users/anderson-mateus.ac5faa60',
@@ -9,6 +9,7 @@ const CONFIG = {
     'rh-management': '',
     'loja-horizonte': '',
     'sodecia-tv': 'sodecia-corporate-tv',
+    'sodecia-access': 'SODECIA-ACCESS',
     'sodecia-ops': '',
     'wms-pro': '',
     'exercicios-sql': ''
